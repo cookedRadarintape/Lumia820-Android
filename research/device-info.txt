@@ -1,0 +1,12 @@
+Device: Nokia Lumia 820
+Model: RM-825
+Hardware revision: 2.4.3.3
+Firmware revision: 3051.50009.1424.0003
+Operating system: Windows Phone 8.1
+SoC: Qualcomm MSM8960
+CPU architecture: ARMv7
+GPU: Adreno 225
+RAM: 1 GB
+Internal storage: 8 GB
+Host OS: Linux Mint 22.3
+Host architecture: x86_64
